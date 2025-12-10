@@ -59,6 +59,14 @@ export default {
           "4": "hsl(var(--chart-4) / <alpha-value>)",
           "5": "hsl(var(--chart-5) / <alpha-value>)",
         },
+        game: {
+          profit: "hsl(var(--game-profit) / <alpha-value>)",
+          loss: "hsl(var(--game-loss) / <alpha-value>)",
+          buy: "hsl(var(--game-buy) / <alpha-value>)",
+          sell: "hsl(var(--game-sell) / <alpha-value>)",
+          timer: "hsl(var(--game-timer) / <alpha-value>)",
+          gold: "hsl(var(--game-gold) / <alpha-value>)",
+        },
         sidebar: {
           ring: "hsl(var(--sidebar-ring) / <alpha-value>)",
           DEFAULT: "hsl(var(--sidebar) / <alpha-value>)",
@@ -96,10 +104,47 @@ export default {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        "pulse-urgent": {
+          "0%, 100%": { opacity: "1", transform: "scale(1)" },
+          "50%": { opacity: "0.7", transform: "scale(1.05)" },
+        },
+        "slide-up": {
+          from: { opacity: "0", transform: "translateY(20px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
+        },
+        "slide-in-right": {
+          from: { opacity: "0", transform: "translateX(20px)" },
+          to: { opacity: "1", transform: "translateX(0)" },
+        },
+        "pop-in": {
+          "0%": { opacity: "0", transform: "scale(0.8)" },
+          "70%": { transform: "scale(1.05)" },
+          "100%": { opacity: "1", transform: "scale(1)" },
+        },
+        "glow": {
+          "0%, 100%": { boxShadow: "0 0 20px 0 hsl(var(--game-gold) / 0.4)" },
+          "50%": { boxShadow: "0 0 40px 10px hsl(var(--game-gold) / 0.6)" },
+        },
+        "countdown": {
+          "0%": { transform: "scale(1.2)", opacity: "0.5" },
+          "50%": { transform: "scale(1)", opacity: "1" },
+          "100%": { transform: "scale(0.9)", opacity: "0.8" },
+        },
+        "chart-line": {
+          from: { strokeDashoffset: "1000" },
+          to: { strokeDashoffset: "0" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "pulse-urgent": "pulse-urgent 0.5s ease-in-out infinite",
+        "slide-up": "slide-up 0.4s ease-out",
+        "slide-in-right": "slide-in-right 0.3s ease-out",
+        "pop-in": "pop-in 0.4s ease-out",
+        "glow": "glow 2s ease-in-out infinite",
+        "countdown": "countdown 1s ease-out",
+        "chart-line": "chart-line 2s ease-out",
       },
     },
   },
